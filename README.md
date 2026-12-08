@@ -1,4 +1,4 @@
-# Olist Data Engineering Project
+# Olist Data Project
 Data pipeline project using the Olist e-commerce dataset.
 > 🚧 **Status: Work in progress** — this project is still under development and is not finished.
 
