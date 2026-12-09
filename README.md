@@ -7,7 +7,7 @@ A learning project to practice Data Engineering tools and workflows
 (Git/GitHub, Python/pandas, SQL, PostgreSQL, Airflow, Docker, cloud)
 using the public Olist Brazilian e-commerce dataset.
 
-โปรเจคนี้ทำขึ้นเพื่อเรียนรู้และฝึกใช้เครื่องมือของด้วยตัวเอง
+โปรเจคนี้ทำขึ้นเพื่อเรียนรู้และฝึกใช้เครื่องมือด้วยตัวเอง
 
 ## Progress
 - [x] Set up Git/GitHub workflow
